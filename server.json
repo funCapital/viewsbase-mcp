@@ -1,0 +1,10 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.funCapital/viewsbase",
+  "title": "ViewsBase",
+  "description": "Track creator views on TikTok, Reels and Shorts, flag fake views and calculate clipping payouts.",
+  "websiteUrl": "https://viewsbase.com/docs/mcp",
+  "repository": { "url": "https://github.com/funCapital/viewsbase-mcp", "source": "github" },
+  "version": "1.0.0",
+  "remotes": [ { "type": "streamable-http", "url": "https://viewsbase.com/mcp" } ]
+}
