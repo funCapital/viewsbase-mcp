@@ -1,5 +1,7 @@
 # ViewsBase MCP server
 
+[![funCapital/viewsbase-mcp MCP server](https://glama.ai/mcp/servers/funCapital/viewsbase-mcp/badges/score.svg)](https://glama.ai/mcp/servers/funCapital/viewsbase-mcp)
+
 <img src="assets/icon.png" width="64" alt="ViewsBase">
 
 Hosted [Model Context Protocol](https://modelcontextprotocol.io) server for [ViewsBase](https://viewsbase.com), the tracking and payout dashboard for clipping and UGC campaigns. Ask Claude, ChatGPT, Cursor or any MCP client about your campaigns: views per post on TikTok, Instagram Reels and YouTube Shorts, fake-view flags, what each creator is owed, and what needs your attention.
